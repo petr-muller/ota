@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/andygrunwald/go-jira v1.17.0
 	github.com/charmbracelet/bubbles v1.0.1
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/fang v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/sirupsen/logrus v1.10.2
