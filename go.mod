@@ -3,7 +3,7 @@ module github.com/petr-muller/ota
 go 1.27.0
 
 require (
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/fang v1.0.1
